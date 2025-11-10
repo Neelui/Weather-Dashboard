@@ -1,0 +1,9 @@
+The Clima Dashboard is an advanced interactive data visualization project developed using Microsoft Power BI, designed to present real-time weather forecasts and air quality information in an insightful and user-friendly manner. The dashboard fetches data from a live weather API, processes it using Power Query, and visualizes the key metrics through dynamic and visually appealing charts, cards, and gauges.
+
+The dashboard focuses on providing a comprehensive snapshot of atmospheric and environmental conditions for different cities, including parameters like temperature, humidity, wind speed, visibility, UV index, and precipitation. The interface highlights the current temperature and weather condition of the selected location while also offering comparisons with other cities.
+
+One of the major highlights of this project is the Air Quality Index (AQI) visualization, which summarizes pollutant levels such as SO₂, PM₂.₅, PM₁₀, CO, O₃, and NO₃. Each component is represented through color-coded indicators, making it easy to interpret the air quality status as good, moderate, or unhealthy.
+
+The Forecast Weather section provides a three-day temperature trend using line charts, helping users understand upcoming weather fluctuations. The dashboard also features sunrise and sunset timings, allowing users to observe daily daylight variations. In addition, the Chance of Rain component displays rain probabilities for upcoming days using percentage bars, giving a complete outlook of expected weather patterns.
+
+The design follows a modern dark-themed layout with smooth color gradients, ensuring visual comfort and clarity. By combining aesthetic design with analytical functionality, the dashboard demonstrates how Power BI can be utilized to transform raw API data into actionable insights.
